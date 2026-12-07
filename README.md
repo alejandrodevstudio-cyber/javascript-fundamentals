@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10182D,50:25345B,100:593A85&height=160&text=JavaScript%20Fundamentals&fontColor=FFFFFF&fontSize=38&desc=ALEDEV%20%2F%20Developer%20Studio&descSize=18&descAlignY=75" width="100%" />
+![ALEDEV JavaScript Fundamentals](javascript-header.svg)
 
-![JavaScript](https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Level](https://img.shields.io/badge/Level-Foundations-38BDF8?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In_Development-8B5CF6?style=for-the-badge)
-
-**Learn. Build. Understand. Improve.**
+[![Continuous Integration](https://github.com/alejandrodevstudio-cyber/javascript-fundamentals/actions/workflows/ci.yml/badge.svg)](https://github.com/alejandrodevstudio-cyber/javascript-fundamentals/actions/workflows/ci.yml)
 
 </div>
 

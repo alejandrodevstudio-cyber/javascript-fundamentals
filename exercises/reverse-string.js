@@ -9,11 +9,7 @@
  * - Function return values
  */
 
-function reverseString(text) {
+export function reverseString(text) {
     return text.split("").reverse().join("");
 }
 
-// Example usage
-console.log(reverseString("Hello"));
-console.log(reverseString("JavaScript"));
-console.log(reverseString("Aledev"));

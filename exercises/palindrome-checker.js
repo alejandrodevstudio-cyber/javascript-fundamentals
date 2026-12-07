@@ -10,7 +10,7 @@
  * - Boolean comparisons
  */
 
-function isPalindrome(text) {
+export function isPalindrome(text) {
     const normalisedText = text
         .toLowerCase()
         .replace(/[^a-z0-9]/g, "");
@@ -23,8 +23,3 @@ function isPalindrome(text) {
     return normalisedText === reversedText;
 }
 
-// Example usage
-console.log(isPalindrome("Radar"));
-console.log(isPalindrome("Level"));
-console.log(isPalindrome("JavaScript"));
-console.log(isPalindrome("Never odd or even"));

@@ -9,7 +9,7 @@
  * - Case normalisation
  */
 
-function countVowels(text) {
+export function countVowels(text) {
     const vowels = "aeiou";
     let count = 0;
 
@@ -22,7 +22,4 @@ function countVowels(text) {
     return count;
 }
 
-// Example usage
-console.log(countVowels("Hello"));
-console.log(countVowels("JavaScript"));
-console.log(countVowels("Artificial Intelligence"));
+

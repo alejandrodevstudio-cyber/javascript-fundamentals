@@ -9,7 +9,7 @@
  * - Input validation
  */
 
-function findLargestNumber(numbers) {
+export function findLargestNumber(numbers) {
     if (numbers.length === 0) {
         return null;
     }
@@ -25,8 +25,4 @@ function findLargestNumber(numbers) {
     return largest;
 }
 
-// Example usage
-console.log(findLargestNumber([10, 25, 8, 42, 17]));
-console.log(findLargestNumber([-10, -5, -20]));
-console.log(findLargestNumber([100]));
-console.log(findLargestNumber([]));
+
