@@ -58,8 +58,6 @@ The objective is to develop a stronger understanding of software engineering thr
 
 ## 06 / Learning Roadmap
 
-## 06 / Learning Roadmap
-
 - [x] Variables and data types
 - [x] Conditional statements
 - [x] Loops
