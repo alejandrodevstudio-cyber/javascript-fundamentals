@@ -1,12 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10182D,50:25345B,100:593A85&height=160&text=JavaScript%20Fundamentals&fontColor=FFFFFF&fontSize=38&desc=ALEDEV%20%2F%20Developer%20Studio&descSize=18&descAlignY=75" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10182D,50:25345B,100:593A85&height=160&text=JavaScript%20Fundamentals&fontColor=FFFFFF&fontSize=38&desc=ALEDEV%20%2F%20Developer%20Studio&descSize=18&descAlignY=75" width="100%" /> 
+
+**Learn. Build. Understand. Improve.**
 
 ![JavaScript](https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Level](https://img.shields.io/badge/Level-Foundations-38BDF8?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In_Development-8B5CF6?style=for-the-badge)
 
-**Learn. Build. Understand. Improve.**
+[![Continuous Integration](https://github.com/alejandrodevstudio-cyber/javascript-fundamentals/actions/workflows/ci.yml/badge.svg)](https://github.com/alejandrodevstudio-cyber/javascript-fundamentals/actions/workflows/ci.yml)
+
+![Testing](https://img.shields.io/badge/Testing-Node.js_Test_Runner-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Unit Tests](https://img.shields.io/badge/Unit_Tests-20-8B5CF6?style=for-the-badge)
+![Dependencies](https://img.shields.io/badge/External_Dependencies-0-38BDF8?style=for-the-badge)
 
 </div>
 
@@ -64,8 +70,9 @@ The objective is to develop a stronger understanding of software engineering thr
 - [x] Functions
 - [x] Arrays
 - [x] Objects
-- [ ] Practical exercises
-- [ ] Automated testing
+- [x] Practical exercises
+- [x] Automated testing
+- [ ] Continuous integration
 - [ ] Technical documentation
 
 ## 07 / AI-Assisted Development
