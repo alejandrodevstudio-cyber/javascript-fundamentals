@@ -1,15 +1,5 @@
-/**
- * Exercise 01: Reverse String
- *
- * Objective: Reverse the characters of a string.
- *
- * Concepts:
- * - String manipulation
- * - Array methods
- * - Function return values
- */
-
+/** Reverse a string by Unicode code point (not grapheme cluster). */
 export function reverseString(text) {
-    return text.split("").reverse().join("");
+    if (typeof text !== "string") throw new TypeError("Expected a string");
+    return Array.from(text).reverse().join("");
 }
-

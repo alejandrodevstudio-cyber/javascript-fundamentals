@@ -1,25 +1,9 @@
-/**
- * Exercise 02: Vowel Counter
- *
- * Objective: Count the vowels in a string.
- *
- * Concepts:
- * - Loops
- * - Conditional statements
- * - Case normalisation
- */
-
+/** Count English vowels (a, e, i, o, u), ignoring case. */
 export function countVowels(text) {
-    const vowels = "aeiou";
+    if (typeof text !== "string") throw new TypeError("Expected a string");
     let count = 0;
-
     for (const character of text.toLowerCase()) {
-        if (vowels.includes(character)) {
-            count++;
-        }
+        if ("aeiou".includes(character)) count++;
     }
-
     return count;
 }
-
-

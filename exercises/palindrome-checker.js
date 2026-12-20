@@ -1,25 +1,7 @@
-/**
- * Exercise 05: Palindrome Checker
- *
- * Objective: Determine whether a string reads
- * the same forwards and backwards.
- *
- * Concepts:
- * - String normalisation
- * - Regular expressions
- * - Boolean comparisons
- */
-
+/** Compare Unicode letters and numbers, ignoring case and punctuation. */
 export function isPalindrome(text) {
-    const normalisedText = text
-        .toLowerCase()
-        .replace(/[^a-z0-9]/g, "");
-
-    const reversedText = normalisedText
-        .split("")
-        .reverse()
-        .join("");
-
-    return normalisedText === reversedText;
+    if (typeof text !== "string") throw new TypeError("Expected a string");
+    const normalised = text.toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}]/gu, "");
+    const characters = Array.from(normalised);
+    return normalised === characters.reverse().join("");
 }
-

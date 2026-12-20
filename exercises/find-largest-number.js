@@ -1,28 +1,10 @@
-/**
- * Exercise 04: Find Largest Number
- *
- * Objective: Identify the largest number in an array.
- *
- * Concepts:
- * - Comparison operators
- * - Iteration
- * - Input validation
- */
-
+/** Find the maximum finite number; empty arrays return null. */
 export function findLargestNumber(numbers) {
-    if (numbers.length === 0) {
-        return null;
-    }
-
-    let largest = numbers[0];
-
+    if (!Array.isArray(numbers)) throw new TypeError("Expected an array");
+    let largest = null;
     for (const number of numbers) {
-        if (number > largest) {
-            largest = number;
-        }
+        if (!Number.isFinite(number)) throw new TypeError("Expected finite numbers");
+        if (largest === null || number > largest) largest = number;
     }
-
     return largest;
 }
-
-

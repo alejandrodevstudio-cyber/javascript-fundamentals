@@ -1,0 +1,28 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { reverseString } from "../exercises/reverse-string.js";
+import { countVowels } from "../exercises/vowel-counter.js";
+import { sumNumbers } from "../exercises/number-sum.js";
+import { findLargestNumber } from "../exercises/find-largest-number.js";
+import { isPalindrome } from "../exercises/palindrome-checker.js";
+
+test("Reverse preserves supplementary Unicode characters", () => assert.equal(reverseString("A🎵B"), "B🎵A"));
+test("Reverse rejects nonstrings", () => assert.throws(() => reverseString(123), TypeError));
+test("Vowels rejects null", () => assert.throws(() => countVowels(null), TypeError));
+test("Vowels explicitly uses English vowels", () => assert.equal(countVowels("áéíóúAE"), 2));
+test("Sum rejects nonarrays", () => assert.throws(() => sumNumbers("12"), TypeError));
+test("Sum rejects numeric strings", () => assert.throws(() => sumNumbers([1,"2"]), TypeError));
+test("Sum rejects NaN and infinity", () => { for (const n of [NaN, Infinity, -Infinity]) assert.throws(() => sumNumbers([n]), TypeError); });
+test("Sum rejects sparse arrays", () => assert.throws(() => sumNumbers(Array(2)), TypeError));
+test("Sum detects overflow", () => assert.throws(() => sumNumbers([Number.MAX_VALUE, Number.MAX_VALUE]), RangeError));
+test("Sum does not mutate input", () => assert.equal(sumNumbers(Object.freeze([1,2])), 3));
+test("Maximum rejects nonarrays", () => assert.throws(() => findLargestNumber("12"), TypeError));
+test("Maximum rejects invalid elements", () => { for (const n of ["2",NaN,Infinity,null]) assert.throws(() => findLargestNumber([1,n]), TypeError); });
+test("Maximum rejects sparse arrays", () => assert.throws(() => findLargestNumber(Array(2)), TypeError));
+test("Maximum handles duplicates without mutation", () => assert.equal(findLargestNumber(Object.freeze([2,4,4])), 4));
+test("Palindrome rejects nonstrings", () => assert.throws(() => isPalindrome(null), TypeError));
+test("Palindrome retains accented letters", () => assert.equal(isPalindrome("áa"), false));
+test("Palindrome handles canonical equivalence", () => assert.equal(isPalindrome("áxa\u0301"), true));
+test("Palindrome retains non-Latin letters", () => assert.equal(isPalindrome("你好"), false));
+test("Palindrome handles empty normalised text", () => assert.equal(isPalindrome("!?"), true));
+test("Palindrome handles digits", () => assert.equal(isPalindrome("12321"), true));

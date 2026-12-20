@@ -20,7 +20,7 @@ This repository documents my practical learning journey in JavaScript and softwa
 | --- | --- |
 | Core JavaScript modules | 6 |
 | Practical exercises | 5 |
-| Automated unit tests | 20 |
+| Automated unit tests | 40 (20 original + 20 edge cases) |
 | CI environments | Node.js 22, 24 and 26 |
 | External dependencies | 0 |
 | First verified CI run | Successful |
@@ -67,6 +67,12 @@ cd javascript-fundamentals
 node basics/variables.js
 ```
 
+### Reproducible installation
+
+```bash
+npm ci
+```
+
 ### Run automated tests
 
 ```bash
@@ -85,8 +91,8 @@ No external dependencies are required.
 
 The project uses the built-in Node.js Test Runner and strict assertions to verify the exercise functions.
 
-- 20 automated unit tests.
-- 5 test suites.
+- 40 automated unit tests.
+- 5 original test suites and 20 additional edge-case tests.
 - Standard scenarios and selected edge cases.
 - ES Modules.
 - Automated continuous integration.
@@ -131,6 +137,9 @@ javascript-fundamentals/
 
 These documents describe the development process, technical challenges, verification methods and learning objectives.
 
+- [Function contracts and complexity](notes/function-contracts.md)
+- [Changelog](CHANGELOG.md)
+
 ## 10 / Project Roadmap
 
 - [x] Variables and data types
@@ -143,7 +152,7 @@ These documents describe the development process, technical challenges, verifica
 - [x] Automated testing
 - [x] Continuous integration
 - [x] Technical documentation
-- [ ] Extended input validation
+- [x] Extended input validation
 - [ ] Additional programming challenges
 
 Completed milestones represent implemented and verified project activities, not mastery of every subject.

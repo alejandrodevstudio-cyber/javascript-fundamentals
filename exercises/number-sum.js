@@ -1,16 +1,11 @@
-/**
- * Exercise 03: Number Sum
- *
- * Objective: Calculate the sum of numbers in an array.
- *
- * Concepts:
- * - Array iteration
- * - Accumulator variables
- * - The reduce() method
- */
-
+/** Sum finite numbers in a dense array; empty arrays return zero. */
 export function sumNumbers(numbers) {
-    return numbers.reduce((total, number) => total + number, 0);
+    if (!Array.isArray(numbers)) throw new TypeError("Expected an array");
+    let total = 0;
+    for (const number of numbers) {
+        if (!Number.isFinite(number)) throw new TypeError("Expected finite numbers");
+        total += number;
+    }
+    if (!Number.isFinite(total)) throw new RangeError("Sum exceeds finite range");
+    return total;
 }
-
-
